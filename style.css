@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+/* Navbar */
+header {
+  background: #111827;
+  padding: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* Sections */
+section {
+  padding: 50px;
+  text-align: center;
+  background: white;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+.hidden {
+  display: none;
+}
